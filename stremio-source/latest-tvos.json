@@ -4,12 +4,12 @@
   "platform": "tvos",
   "bundleIdentifier": "com.stremio.pal",
   "latest": {
-    "version": "2.1.4",
-    "build": "29",
-    "downloadURL": "https://dl.strem.io/apple/2.1.4b29/tvos/stremio_tvOS.ipa",
-    "size": 78033205,
-    "sha256": "5fd0bebcc9d150456b6907d3b540b1bb8fb92eee27980637ef216ae6276094ea"
+    "version": "2.1.5",
+    "build": "30",
+    "downloadURL": "https://dl.strem.io/apple/2.1.5b30/tvos/stremio_tvOS.ipa",
+    "size": 81365447,
+    "sha256": "e129083c7dc2d2c8201f88c57736464b96f168b5e2cd0b08a293b6e3d4d0636c"
   },
   "bootstrap": false,
-  "verifiedAt": "2026-12-08T01:59:59+00:00"
+  "verifiedAt": "2026-12-25T22:55:59+00:00"
 }
